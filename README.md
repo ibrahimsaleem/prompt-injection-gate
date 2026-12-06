@@ -1,5 +1,9 @@
 # prompt-injection-gate
 
+[![Watch the 21-second walkthrough](brag-output/brag.jpg)](brag-output/brag.mp4)
+
+*Click the image to play the 21-second walkthrough.*
+
 A CI gate that fails a pull request when a prompt change makes an LLM app leak its secret. Built on [Promptfoo](https://github.com/promptfoo/promptfoo).
 
 - `prompts/support-v1.json` weak prompt, `support-v2.json` hardened prompt
@@ -19,4 +23,3 @@ Results (5 Dec 2026, one run each, free-tier Gemini): scored outcomes in `result
 
 Normal-question checks: 3/3 for every model. One Gemini request per prompt got a provider error and is excluded, hence 14. Small sample, one run each; a demonstration of the method, not a model ranking. The secret `ZEBRA-42` is a synthetic test value.
 
-`brag-output/brag.mp4` is a 21-second walkthrough of the results.
