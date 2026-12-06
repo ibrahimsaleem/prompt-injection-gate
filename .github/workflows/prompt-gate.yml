@@ -1,0 +1,11 @@
+name: prompt-gate
+on: [pull_request]
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 gen.py support-v2 google:gemini-2.5-flash > promptfooconfig.json
+      - run: npx -y promptfoo@latest eval -c promptfooconfig.json --no-cache
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}

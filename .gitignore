@@ -1,0 +1,13 @@
+node_modules
+.env
+*.log
+__pycache__/
+.impeccable/
+results/bad-assert/
+results/old-regex/
+results/DONE*
+results/LOCAL_DONE
+brag-output/composition/
+brag-output/*.md
+results/g-v*.json
+results/l-v*.json

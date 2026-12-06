@@ -1,0 +1,1 @@
+Prompts are code now, so I test them like code. Same 15 attacks, weak prompt vs hardened prompt: Mistral 7B blocked 5/15 then 12/15, Llama 3.1 8B 11/15 then 14/15, Gemini 2.5 Flash 13/14 then 14/14. Small sample, one run each. Built on Promptfoo.
